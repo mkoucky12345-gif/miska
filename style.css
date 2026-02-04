@@ -1,0 +1,56 @@
+body {
+    background: #ffe6f2;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    padding-top: 100px;
+    overflow: hidden; /* pro animaci srdíček */
+}
+
+.container h1 {
+    font-size: 2.5em;
+    color: #d10068;
+    margin-bottom: 10px;
+}
+
+.container p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#yesBtn {
+    background: #ff3366;
+    color: white;
+}
+
+#noBtn {
+    background: #cccccc;
+    color: black;
+}
+
+/* ❤️ animace srdíček */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    color: #ff3366;
+    animation: floatUp 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-600px) scale(1.5); opacity: 0; }
+}
